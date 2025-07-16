@@ -213,7 +213,7 @@ Alertas enviados pelo sistema sobre prazos, atualizações ou eventos.
 
 ## 💼 Quem Somos
 
-Na **i‑Fasil**, somos movidos pelo propósito de criar soluções tecnológicas que **transformam desafios em oportunidades**. Somos uma marca da **Medeiros Corporation Inc.**, empresa inovadora no setor de **tecnologia educacional**, especializada no desenvolvimento de **softwares personalizados e plataformas inteligentes**.
+Na [i‑Fasil](https://fasil.criarsite.online), somos movidos pelo propósito de criar soluções tecnológicas que **transformam desafios em oportunidades**. Somos uma marca da **🏷️ Medeiros de.**, empresa do setor de **tecnologia**, especializada no desenvolvimento de **softwares personalizados e plataformas inteligentes**.
 
 Nosso compromisso é com a **inovação contínua**, a **excelência técnica** e a **satisfação de nossos clientes**. Por meio de soluções modernas como o **i‑Escola**, buscamos **impulsionar a transformação digital na educação** e fortalecer a relação entre **instituições, educadores, alunos e famílias**.
 
@@ -240,7 +240,7 @@ Ser referência global em **tecnologia educacional**, reconhecidos por nossa **c
 - **Colaboração:** Acreditamos no trabalho em equipe para alcançar resultados excepcionais.
 - **Orientação ao Cliente:** Entendemos profundamente as necessidades dos nossos clientes e colocamos sua experiência no centro de tudo o que fazemos.
 
-> Na i‑Fasil, **transformamos inteligência em dados para a educação**, com soluções que conectam pessoas, escolas e conhecimento.
+> Na [i‑Fasil](https://fasil.criarsite.online), **transformamos inteligência em dados para a educação**, com soluções que conectam pessoas, escolas e conhecimento.
 
 ---
 
