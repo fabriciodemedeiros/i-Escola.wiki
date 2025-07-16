@@ -254,3 +254,8 @@ Mais do que uma ferramenta digital, o i‑Escola representa um compromisso com a
 Este documento apresenta os principais aspectos da plataforma, com o objetivo de apoiar gestores, educadores e demais envolvidos na sua adoção e uso.
 
 📚 Ao utilizar o i‑Escola, instituições educacionais podem focar no que realmente importa: **o desenvolvimento integral dos estudantes e a excelência da educação**.
+
+---
+📄 Documentação oficial: [Wiki do i‑Escola](https://github.com/fabriciodemedeiros/i-Escola/wiki)  
+🌐 Acesse o sistema: [i-Escola](https://fasil.criarsite.online/i-School/)  
+📬 Contato institucional: [Fale Conosco](https://fasil.criarsite.online/contact)
