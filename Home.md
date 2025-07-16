@@ -1,4 +1,4 @@
-# 🎓 i‑Escola – Sistema de Gerenciamento Escolar
+# 🎓 i‑Escola — Sistema de Gerenciamento Escolar
 
 Desenvolvido por **Fabrício de Medeiros**
 
@@ -34,7 +34,7 @@ Ao explorar este documento, você conhecerá as principais funcionalidades do si
 
 ---
 
-# 🧭 Apresentação Geral do Sistema i‑Escola
+# 🧭 Apresentação do Sistema i‑Escola
 
 O **i‑Escola** é uma plataforma web de gestão escolar criada para atender às necessidades de escolas públicas e privadas, oferecendo módulos para:
 
@@ -83,14 +83,13 @@ O sistema prioriza a **segurança dos dados**, a **escalabilidade** e uma **expe
 > **Sua escola (ou rede)** pode reduzir significativamente o tempo dedicado à geração de relatórios, melhorar a consistência entre unidades e liberar mais tempo para o desenvolvimento pedagógico.
 
 ---
+# 🧭 Visão Estratégica
 
-# Visão Geral do i-Escola
+O **i‑Escola** é mais do que uma plataforma de gestão — é uma solução integrada que **unifica processos pedagógicos e administrativos** em um ambiente digital **seguro**, **acessível** e **focado na experiência do usuário**.
 
-O **i‑Escola** é uma plataforma integrada de gestão escolar que centraliza e organiza todas as atividades pedagógicas e administrativas. Seu objetivo é oferecer às instituições públicas e privadas um ambiente **unificado, acessível, seguro e fácil de usar**, disponível de qualquer dispositivo com acesso à internet.
+Com módulos específicos para cada perfil (gestores, professores, alunos e responsáveis), o sistema promove a **transparência**, a **eficiência** e o **desenvolvimento educacional com base em dados reais**.
 
-A solução foi desenvolvida para atender a diferentes públicos da comunidade escolar, oferecendo funcionalidades específicas para cada perfil, com foco em **eficiência, transparência e melhoria da qualidade educacional**.
-
-> O i‑Escola foi concebido para **descomplicar a gestão escolar** e **fortalecer a comunicação entre escola, educadores e famílias**. Ao integrar esses módulos em uma única plataforma, promove-se mais agilidade, economia de tempo e foco no que realmente importa: **a aprendizagem dos estudantes**.
+> Ao integrar todas as funcionalidades essenciais em uma única solução, o i‑Escola descomplica a gestão, **fortalece o vínculo entre escola e comunidade** e coloca a **aprendizagem dos estudantes no centro das decisões**.
 
 ---
 
